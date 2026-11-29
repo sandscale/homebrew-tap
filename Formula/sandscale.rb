@@ -7,28 +7,28 @@
 class Sandscale < Formula
   desc "Sandscale cloud workspaces, sandboxes, build hosts and vault from the terminal"
   homepage "https://sandscale.dev"
-  version "1.3.0"
+  version "1.4.0"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.3.0/sandscale-darwin-arm64"
-      sha256 "a502f18fd4980779e844c0466a90e6216a23e9ab8323d0639608009cd6cd62ae"
+      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.4.0/sandscale-darwin-arm64"
+      sha256 "fa3e92f6d035b7db8f3cfdc350937ba456fa832ea45aac2ac6891054a9a8febe"
     end
     on_intel do
-      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.3.0/sandscale-darwin-x64"
-      sha256 "12306a816f33bda235b177def9e8cf275bc47348fc7a5b62b161eb7a1b1d2027"
+      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.4.0/sandscale-darwin-x64"
+      sha256 "805c1b0972d3a4cfcb12a0f5fda6cd5af98059ab29f1d22af13ca3977cf6f6bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.3.0/sandscale-linux-arm64"
-      sha256 "9f2f59a13f0c7e84ad1f0c81f31a91d80ccfd1589522b2cea63f5ea647a6a634"
+      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.4.0/sandscale-linux-arm64"
+      sha256 "cbca9030791b07fd48f17084c8b76aacfd7786d9ae32b48acfa15585baf8f5bf"
     end
     on_intel do
-      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.3.0/sandscale-linux-x64"
-      sha256 "fde73122db40276551fcacadb2f99b10f45b9329e40578d0fd11263d1e7e6e40"
+      url "https://github.com/sandscale/cli/releases/download/sandscale-cli-1.4.0/sandscale-linux-x64"
+      sha256 "460d061e9ffc4cf3394441c6d75f6aaab88080ab093f26e7f2e66d5e21eac975"
     end
   end
 
